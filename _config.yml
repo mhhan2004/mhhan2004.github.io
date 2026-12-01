@@ -1,0 +1,9 @@
+title: Freelance Notes
+description: "Plain-English tips and templates for freelancers: scope, pricing, proposals and client handoffs."
+url: "https://mhhan2004.github.io"
+lang: en
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
