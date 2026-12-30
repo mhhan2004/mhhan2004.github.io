@@ -41,7 +41,7 @@ Before you send it, divide the price by the hours you expect to work. If the res
 
 ## Tools
 
-I made two $3 templates that fit this: the [Freelance Proposal & Quote Kit](https://mhhan.gumroad.com/l/ehezq) and the [Freelance Rate Calculator Kit](https://mhhan.gumroad.com/l/slkhin). A plain spreadsheet works just as well if you prefer to build your own.
+I made two $1 templates that fit this: the [Freelance Proposal & Quote Kit](https://mhhan.gumroad.com/l/ehezq) and the [Freelance Rate Calculator Kit](https://mhhan.gumroad.com/l/slkhin). A plain spreadsheet works just as well if you prefer to build your own.
 
 ## FAQ
 
